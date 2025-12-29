@@ -1,0 +1,116 @@
+/* CartPage.css */
+
+.cart-container {
+  min-height: 100vh;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+}
+
+/* Heading */
+.cart-container h1 {
+  text-align: center;
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Empty cart */
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #777;
+  margin-top: 50px;
+}
+
+/* Grid layout */
+.cart-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Card */
+.cart-item {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Attractive small image */
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 10px auto;
+  display: block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Name */
+.cart-item h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 8px 0;
+}
+
+/* Price */
+.cart-item p {
+  font-size: 17px;
+  color: #e53935;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Remove button */
+.remove-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ff5252;
+  color: #fff;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background-color: #e53935;
+}
+
+/* Total */
+.total-price {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+.total-price span {
+  color: #e53935;
+}
+
+/* Buy button */
+.buy-now-btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.buy-now-btn button {
+  padding: 10px 30px;
+  font-size: 15px;
+  border: none;
+  border-radius: 25px;
+  background-color: #4caf50;
+  color: #fff;
+  cursor: pointer;
+}
+
+.buy-now-btn button:hover {
+  background-color: #43a047;
+}
